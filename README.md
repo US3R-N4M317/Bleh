@@ -16,5 +16,14 @@
 <h2> <p align="center"> ★.°•[ᴇxᴛʀᴀ ɪɴғᴏʀᴍᴀᴛɪᴏɴ!]•°.★ : "</h2>
 </p> <img height="400" src="https://i.pinimg.com/474x/07/b0/9c/07b09c5db31674cc6dcd512765a6774d.jpg"/
 </a> ᴍʏ ғᴀᴠᴏʀɪᴛᴇ sᴏɴɢ ᴀʀᴛɪsᴛs/ʙᴀɴᴅs ᴀʀᴇ sᴛᴏᴍᴀᴄʜ ʙᴏᴏᴋ, sʟᴇᴇᴘ ᴛᴏᴋᴇɴ, 𝟼ᴇᴀʀʟʏʜᴜᴍᴀɴ, ᴀɴᴅ 𝟹 ᴅᴀʏs ɢʀᴀᴄᴇ (ʏᴇs ᴡᴇɪʀᴅ ɪᴋ)/ғᴀᴠᴏʀɪᴛᴇ ғᴏᴏᴅ: ᴏᴍᴇʟᴇᴛs/ ᴄᴏʟᴏʀ: ᴘᴜʀᴘʟᴇ/ ᴀɴɪᴍᴀʟ: sɴᴀᴋᴇ/ ᴡᴇʟᴘ, ᴛʜᴀᴛ's ᴍʏ ʙɪᴏ ғᴏʀ ʏᴀ, ʜᴏᴘᴇ ʏᴏᴜ ʜᴀᴠᴇ ᴀ ɢᴏᴏᴅ ᴅᴀʏ^^  
+
+ 
+ <details> <summary><strong>☆ρℓα¢єѕ тσ fιи∂/ α∂∂ мє σи (¢ℓι¢к тσ ѕєє)☆</strong></summary>
+
+  ### Ponytown 
+  in ponytown I'm in one of 2 places, <div align="left"><br> <img width="400" src="https://s6.ezgif.com/tmp/ezgif-60fe7c3095767d6e.jpg" alt="Description of the image">  <div align="left"><strong>I'm usual in Safe server 1, pls feel free to int/ interact 
+  <br> <img width="400" src="https://s6.ezgif.com/tmp/ezgif-6cb508894a93b7f3.jpg" alt="Description of the image">
+  ### Vrchat (pls ask before adding or I'll not accept ur request)
+<div align="left"><br> <strong></strong>Ok, pls whisper me on ponytown before adding me on Vrchat, I'm very insured abt my voice so pls ask permission before adding me, I'd want to know it's you and that I trust you before adding you (Picture taken from my alt account) <div align="left"><br> <img width="800" src="https://s6.ezgif.com/tmp/ezgif-60df24657d062515.png" alt="Description of the image">
 </p> <img height="400" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34b9d69a-6ec2-4cb0-bd53-cbf033aa9ab2/dhaahvk-48d6e0ff-453d-422b-a53f-6628d4e1b165.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8zNGI5ZDY5YS02ZWMyLTRjYjAtYmQ1My1jYmYwMzNhYTlhYjIvZGhhYWh2ay00OGQ2ZTBmZi00NTNkLTQyMmItYTUzZi02NjI4ZDRlMWIxNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0KXwbSf8UZAyD6cO0QDeDb0ctKjIfp9uIHqjVnHFXMI"/
 </a>
