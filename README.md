@@ -1,4 +1,4 @@
-</h2> <img length=5000 width=400" src="https://blinkies.cafe/b/display/0188-knifechainsaw.gif"/>
+<img src="https://https://blinkies.cafe/b/display/0188-knifechainsaw.gif" width="800" alt="Description of GIF">
 </a> <p align="center">~★.°•[ᴍʏ ʙɪᴏ<𝟹]•°.★~ </h2>
 </p> <img height="400" src="https://i.pinimg.com/736x/d0/75/b4/d075b4d919a16febbdd4bc59f810469b.jpg"/
 </a>"/
