@@ -25,5 +25,4 @@
   <br> <img width="400" src="https://s6.ezgif.com/tmp/ezgif-6cb508894a93b7f3.jpg" alt="Description of the image">
   ### Vrchat (pls ask before adding or I'll not accept ur request)
 <div align="left"><br> <strong></strong>Ok, pls whisper me on ponytown before adding me on Vrchat, I'm very insecure abt my voice so pls ask permission before adding me, I'd want to know it's you and that I trust you before adding you (Picture taken from my alt account) <div align="left"><br> <img width="800" src="https://s6.ezgif.com/tmp/ezgif-60df24657d062515.png" alt="Description of the image">
-</p> <img height="400" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34b9d69a-6ec2-4cb0-bd53-cbf033aa9ab2/dhaahvk-48d6e0ff-453d-422b-a53f-6628d4e1b165.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8zNGI5ZDY5YS02ZWMyLTRjYjAtYmQ1My1jYmYwMzNhYTlhYjIvZGhhYWh2ay00OGQ2ZTBmZi00NTNkLTQyMmItYTUzZi02NjI4ZDRlMWIxNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0KXwbSf8UZAyD6cO0QDeDb0ctKjIfp9uIHqjVnHFXMI"/
-</a>
+</p> <img height="400" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/34b9d69a-
